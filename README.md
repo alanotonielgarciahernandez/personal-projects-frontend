@@ -1,90 +1,95 @@
-<!-- markdownlint-disable heading-start-left first-line-h1 -->
-<!-- markdownlint-capture -->
-<!-- markdownlint-disable no-inline-html heading-increment -->
+<div align="center">
+  <img src="./public/logo.svg" alt="Personal Projects" height="100">
 
-<div align='center'>
-  <img src='./public/logo.svg' alt='Alan Otoniel García Hernández Personal Projects' height='100px'>
+  # Personal Projects Frontend
 
-  #### GitHub-like web application used to exhibit personal projects source code.
+  **GitHub-like web application to browse the source code of personal projects.**  
+  **Aplicación web estilo GitHub para explorar el código fuente de proyectos personales.**
+
+  [![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+  [![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
+  [![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+
+  [![Live Demo](https://img.shields.io/badge/Live_Demo-projects.alanotonielgarciahernandez.com-blue?style=flat-square)](https://projects.alanotonielgarciahernandez.com)
 </div>
 
-# Information
-Started in June 26 of 2024, The Personal Projects web application was developed after watching 36 over 55 hours of a ReactJS course on Udemy.  
-With the need to build a portfolio to increase my chances of getting a job, I made the decision to pause the course and work on this project to build my portfolio and to test and expand my knowledge and skill.
+---
 
-## How has this project helped me build my portfolio?
-The Personal Projects web application source code shows my understanding and skill in action by using most of the tools provided by the technology used and by implementing the project with systems using different technologies as currently used by leading companies.
-In addition, using this project to expose my work and make it understandable to all the public helps to showcase my knowledge.
+## Demo / Demostración
 
-## How has this project helped me test and expand my knowledge?
-Trying to replicate an application like GitHub made me learn how it works on the inside, how long does it take to replicate the same application only with the main functionalities and how long would it take to add extra functionalities like codespaces.
+**Live / En vivo:** [https://projects.alanotonielgarciahernandez.com](https://projects.alanotonielgarciahernandez.com)
 
-## How has this project helped to test and expand my skills?
-Working in an application all by myself without following steps from a course or tutorial made me train my logical process.
+<!-- Add screenshots -->
+![Home](./docs/screenshots/home.png)
+![Files](./docs/screenshots/files.png)
+![Commits](./docs/screenshots/commits.png)
 
-## Why did I make this project?
-I was interested in how GitHub works to bring data from Git repositories to a website where users can inspect many projects in an accessible way.
-Also, making a copy of an existing software helps to skip the search for ideas process to start directly with the development process.
+## What it does / Qué hace
 
-## What's next?
-Of course, I will continue working on other projects I have in mind, expanding even more my knowledge on many different technologies, but also, I will be maintaining and optimizing this project for later personal use.
+- Browse the file tree of any project.  
+  *Navegar el árbol de archivos de cualquier proyecto.*
 
-# How to use
+- View commit history and differences between versions.  
+  *Ver el historial de commits y las diferencias entre versiones.*
 
-## Requirements
-[ NodeJS ]( https://nodejs.org/ ) and [ Yarn ]( https://yarnpkg.com/ ) are required to start working in this project.  
-Install all the node modules by opening a shell and run the following command inside the project folder:
-```sh
+- Preview file contents (code, Markdown, etc.).  
+  *Previsualizar el contenido de archivos (código, Markdown, etc.).*
+
+- Download the project at any specific commit.  
+  *Descargar el proyecto en cualquier commit específico.*
+
+- View open issues.  
+  *Consultar issues abiertos.*
+
+## Tech Stack / Tecnologías
+
+- **Language / Lenguaje:** JavaScript
+- **Framework:** React + Vite
+- **Routing:** React Router
+- **Styling:** Bootstrap + React-Bootstrap
+- **HTTP Client:** Axios
+- **Syntax Highlighter:** React Syntax Highlighter
+- **Markdown:** React Markdown
+
+## How to run it / Cómo correrlo
+
+### Requirements / Requisitos
+
+- Node.js 18+
+- Yarn
+- The backend running (or a public URL)
+
+### Steps / Pasos
+
+```bash
+git clone https://github.com/alanotonielgarciahernandez/personal-projects-frontend.git
+cd personal-projects-frontend
 yarn install
 ```
 
-## Connect with back-end
-This project requires the personal-projects-backend to get projects data. You need to set in a ".env" back-end URL as below:
-```js
-VITE_API_URL='<backend-url>'
-```
-When using docker you will need to set the environment variable as below:
-```js
-API_URL='<backend-url>'
+Create a `.env` file:
+
+```env
+VITE_API_URL=http://localhost:8080
 ```
 
-## Build the project
-Open a shell and run the command below to build the project to the production version.
-```sh
-yarn build
+```bash
+yarn dev
 ```
 
-# Functions
-This project provides the same main functions as GitHub.
+## Technical decisions / Decisiones técnicas
 
-## List project files
-Navigate through projects repository tree.
+- Built as a custom frontend that consumes a GraphQL API instead of the public GitHub API.  
+  *Construido como un frontend personalizado que consume una API GraphQL en lugar de la API pública de GitHub.*
 
-## Jump between commits.
-Watch the projects change history and inspect the differences between its previous state.
+- Focused on the core GitHub browsing features (file tree, history, preview, download).  
+  *Enfocado en las funciones principales de navegación de GitHub (árbol de archivos, historial, preview, descarga).*
 
-## Issues tracking.
-Get the status of known issues.
+## Related / Relacionado
 
-## Download the project at any point.
-Select the point where you would like to download a project to try it on your machine.
+Backend: [personal-projects-backend](https://github.com/alanotonielgarciahernandez/personal-projects-backend)
 
-## Preview the content of the project files.
-Don't wait to download the project to study it, start reading right now the content.
+## License / Licencia
 
-# Icon sources
-- [ Material Icon Theme ]( https://github.com/material-extensions/vscode-material-icon-theme ), licensed under [ MIT License ]( https://github.com/material-extensions/vscode-material-icon-theme?tab=MIT-1-ov-file ).
-- [ React Icons ]( https://github.com/react-icons/react-icons ), licensed under [ various licenses ]( https://github.com/react-icons/react-icons?tab=readme-ov-file#icons ).
-
-# Technologies
-- Programming Language: JavaScript
-- Runtime Environment: [ NodeJS ]( https://github.com/nodejs/node )
-- Package Manager: [ Yarn ]( https://github.com/yarnpkg/berry )
-- Build Tool: [ ReactJS + Vite ]( https://github.com/vitejs/vite )
-- CSS Framework: [ Bootstrap ]( https://github.com/twbs/bootstrap )
-- Bootstrap Library: [ React-Bootstrap ]( https://github.com/react-bootstrap/react-bootstrap )
-- HTTP Client: [ Axios ]( https://github.com/axios/axios )
-- Router: [ React Router ]( https://github.com/remix-run/react-router )
-- Testing Library: [ Jest ]( https://github.com/jestjs/jest )
-- Syntax Highlighter: [ React Syntax Highlighter ]( https://github.com/react-syntax-highlighter/react-syntax-highlighter )
-- Markdown Previewer: [ React Markdown ]( https://github.com/remarkjs/react-markdown )
+MIT
