@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2026-12-20T19:26:41.891Z",
+  "apiUrl": "http://localhost:3000",
+  "projects": [
+    {
+      "name": "nanobot",
+      "display": "Nanobot",
+      "defaultBranch": {
+        "hash": "31af94af08c4e7a647684af3dc3782f374c7cc22",
+        "name": "master"
+      },
+      "branchCount": 2,
+      "tagCount": 1,
+      "commitCount": 9,
+      "branches": [
+        "master",
+        "legacy"
+      ],
+      "tags": [
+        "v1.0.0"
+      ],
+      "commits": [
+        "31af94af08c4e7a647684af3dc3782f374c7cc22",
+        "b4393baf45735a71bd67f42551fbc834c35a03f1",
+        "ad9f360a07df8f9eb6356863f3c16223f71223eb",
+        "aa67d4ef1093b760fef28b3c9e9382612b129e1c",
+        "af273db11f92cfdc92da90c8140bf7ec92929204",
+        "39a9531905831b81c3bbe6640bade69a2448462a",
+        "6a49e88dab23558f712fcc85752aacc9bbd2d01a",
+        "7af19b66475937d9539887d0b085dd510c01d629",
+        "a9a96da85b1b4abe08c47df1285a8ecf4213cfab"
+      ]
+    }
+  ]
+}

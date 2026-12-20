@@ -1,0 +1,103 @@
+{
+  "projects": [
+    {
+      "images": {
+        "logo": "uploads/nanobot-logo.png"
+      },
+      "name": {
+        "original": "nanobot"
+      },
+      "defaultBranch": {
+        "name": "master"
+      },
+      "commitCount": 9,
+      "issueCount": 0
+    }
+  ],
+  "branches": [
+    {
+      "name": "master"
+    },
+    {
+      "name": "legacy"
+    }
+  ],
+  "commits": [
+    {
+      "hash": "31af94af08c4e7a647684af3dc3782f374c7cc22",
+      "date": "2026-11-28T05:58:26Z",
+      "message": [
+        "docs: rewrite README with bilingual format"
+      ]
+    },
+    {
+      "hash": "b4393baf45735a71bd67f42551fbc834c35a03f1",
+      "date": "2026-11-28T05:55:30Z",
+      "message": [
+        "chore: update .gitignore and README.md for improved documentation and file management",
+        "- Expanded .gitignore to include additional directories and files for various build tools and environments.\n- Revised README.md to enhance project description, command usage, and requirements for better clarity."
+      ]
+    },
+    {
+      "hash": "ad9f360a07df8f9eb6356863f3c16223f71223eb",
+      "date": "2026-10-12T05:47:25Z",
+      "message": [
+        "docs: update command list in README for clarity"
+      ]
+    },
+    {
+      "hash": "aa67d4ef1093b760fef28b3c9e9382612b129e1c",
+      "date": "2026-10-12T05:41:19Z",
+      "message": [
+        "feat: error handler, and help command",
+        "- Add global error handler cog for permission/argument errors\n- Replaced default help command with customized version"
+      ]
+    },
+    {
+      "hash": "af273db11f92cfdc92da90c8140bf7ec92929204",
+      "date": "2026-10-12T02:42:54Z",
+      "message": [
+        "refactor: use bot mention as command prefix",
+        "Replace text prefix with commands.when_mentioned so the bot only responds when mentioned"
+      ]
+    },
+    {
+      "hash": "39a9531905831b81c3bbe6640bade69a2448462a",
+      "date": "2026-10-12T00:50:45Z",
+      "message": [
+        "docs: update README for Python + discord.py port",
+        "- Reflect migration from JS/Node to Python\n- Fix command descriptions and technologies list"
+      ]
+    },
+    {
+      "hash": "6a49e88dab23558f712fcc85752aacc9bbd2d01a",
+      "date": "2026-10-12T00:28:27Z",
+      "message": [
+        "refactor: port nanobot from discord.js to discord.py",
+        "- Replace JS bot with Python + discord.py structure\n- bot.py as thin entry point; config via .env\n- Split commands into cogs (utility + research skeleton)",
+        "Co-authored-by: Cursor <cursoragent@cursor.com>"
+      ]
+    },
+    {
+      "hash": "7af19b66475937d9539887d0b085dd510c01d629",
+      "date": "2026-10-06T05:54:07Z",
+      "message": [
+        "refactor: restructure Nanobot for 2.0.0",
+        "- reorganize commands, events, images, and task data under assets/\n- migrate the bot to the new command and event loading structure\n- add phone-task gameplay, verification, and debugging commands\n- add daily Persona, Coraline, and Billie Eilish events\n- centralize configuration values in config.json\n- update dependencies and lockfile for the refactored architecture"
+      ]
+    },
+    {
+      "hash": "a9a96da85b1b4abe08c47df1285a8ecf4213cfab",
+      "date": "2026-10-06T03:50:59Z",
+      "message": [
+        "Initial commit: initialize Nanobot Discord bot with basic commands and configuration",
+        "- Added LICENSE file with MIT license.\n- Created README.md with project information and usage instructions.\n- Implemented 8ball command for random yes/no responses.\n- Developed clear command to delete a specified number of messages.\n- Set up commands management system to dynamically load command files.\n- Added ping command to check bot responsiveness.\n- Created config.json for bot token and prefix configuration.\n- Implemented main.js to handle bot initialization and command execution.\n- Added nodemon.json for development environment configuration.\n- Created package.json with dependencies and scripts for development.\n- Implemented utility functions for loading configuration from JSON.\n- Added yarn.lock for dependency management."
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "name": "v1.0.0"
+    }
+  ]
+}

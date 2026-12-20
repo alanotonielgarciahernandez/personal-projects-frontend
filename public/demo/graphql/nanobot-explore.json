@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "id": "6b273bc93dae4c4115f72041",
+      "description": "Simple Discord bot powered by Python and discord.py.",
+      "images": {
+        "background": "uploads/nanobot-background.png",
+        "logo": "uploads/nanobot-logo.png"
+      },
+      "language": "Python",
+      "lastUpdated": "2026-11-27T23:58:26-06:00",
+      "name": {
+        "display": "Nanobot",
+        "original": "nanobot"
+      },
+      "url": "https://github.com/alanotonielgarciahernandez/nanobot"
+    }
+  ]
+}

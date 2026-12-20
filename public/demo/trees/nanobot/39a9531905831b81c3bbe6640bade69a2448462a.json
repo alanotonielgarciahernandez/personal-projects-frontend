@@ -1,0 +1,87 @@
+{
+  ".env.example": {
+    "name": ".env.example",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  ".gitignore": {
+    "name": ".gitignore",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "LICENSE": {
+    "name": "LICENSE",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "README.md": {
+    "name": "README.md",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "bot.py": {
+    "name": "bot.py",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "cogs": {
+    "name": "cogs",
+    "description": "",
+    "path": "",
+    "type": "Tree",
+    "tree": {
+      "__init__.py": {
+        "name": "__init__.py",
+        "description": "",
+        "path": "cogs/",
+        "type": "Blob",
+        "tree": null
+      },
+      "clean.py": {
+        "name": "clean.py",
+        "description": "",
+        "path": "cogs/",
+        "type": "Blob",
+        "tree": null
+      },
+      "eightball.py": {
+        "name": "eightball.py",
+        "description": "",
+        "path": "cogs/",
+        "type": "Blob",
+        "tree": null
+      },
+      "ping.py": {
+        "name": "ping.py",
+        "description": "",
+        "path": "cogs/",
+        "type": "Blob",
+        "tree": null
+      }
+    }
+  },
+  "config.py": {
+    "name": "config.py",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "requirements.txt": {
+    "name": "requirements.txt",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  }
+}

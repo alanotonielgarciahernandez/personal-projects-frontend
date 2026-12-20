@@ -9,6 +9,7 @@ import { Card } from 'react-bootstrap';
 
 // Import custom components.
 import { ProjectContext } from '../context/ProjectContext';
+import { getAssetUrl } from '../helpers';
 import { ListFiles } from './ListFiles';
 import { ProjectCardHeader } from './ProjectCardHeader';
 
@@ -32,7 +33,7 @@ export const ProjectCard = () =>
       {
         // Project background image.
         {
-          backgroundImage: `linear-gradient( to right, rgb( 15, 15, 15, 1), transparent ), url( '${ import.meta.env.VITE_API_URL }/${ project.data.images.background }' )`,
+          backgroundImage: `linear-gradient( to right, rgb( 15, 15, 15, 1), transparent ), url( '${ getAssetUrl( project.data.images.background ) }' )`,
           backgroundPosition: 'right center',
           backgroundSize: 'cover'
         }

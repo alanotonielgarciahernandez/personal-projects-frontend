@@ -3,9 +3,12 @@
 // the query parameter.
 
 import axios from 'axios';
+import { isDemoMode, resolveDemoQuery } from './demo';
 
 export const getData = async query =>
 {
+  if ( isDemoMode() ) return resolveDemoQuery( query );
+
   // API route.
   const url = `${ import.meta.env.VITE_API_URL }/query`;
 

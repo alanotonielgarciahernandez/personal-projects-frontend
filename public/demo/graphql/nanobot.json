@@ -1,0 +1,43 @@
+{
+  "projects": [
+    {
+      "id": "6b273bc93dae4c4115f72041",
+      "description": "Simple Discord bot powered by Python and discord.py.",
+      "defaultBranch": {
+        "hash": "31af94af08c4e7a647684af3dc3782f374c7cc22",
+        "name": "master"
+      },
+      "branchCount": 2,
+      "tagCount": 1,
+      "commitCount": 9,
+      "images": {
+        "background": "uploads/nanobot-background.png",
+        "logo": "uploads/nanobot-logo.png"
+      },
+      "issueCount": 0,
+      "language": "Python",
+      "name": {
+        "display": "Nanobot",
+        "original": "nanobot"
+      },
+      "technologies": [
+        "Python",
+        "discord.py"
+      ],
+      "url": "https://github.com/alanotonielgarciahernandez/nanobot"
+    }
+  ],
+  "branches": [
+    {
+      "name": "master"
+    },
+    {
+      "name": "legacy"
+    }
+  ],
+  "tags": [
+    {
+      "name": "v1.0.0"
+    }
+  ]
+}

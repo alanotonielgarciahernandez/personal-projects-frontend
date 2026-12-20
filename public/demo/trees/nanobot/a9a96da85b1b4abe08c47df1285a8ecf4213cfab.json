@@ -1,0 +1,109 @@
+{
+  ".gitignore": {
+    "name": ".gitignore",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "LICENSE": {
+    "name": "LICENSE",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "README.md": {
+    "name": "README.md",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "commands": {
+    "name": "commands",
+    "description": "",
+    "path": "",
+    "type": "Tree",
+    "tree": {
+      "8ballCommand.js": {
+        "name": "8ballCommand.js",
+        "description": "",
+        "path": "commands/",
+        "type": "Blob",
+        "tree": null
+      },
+      "cleanCommand.js": {
+        "name": "cleanCommand.js",
+        "description": "",
+        "path": "commands/",
+        "type": "Blob",
+        "tree": null
+      },
+      "commands.js": {
+        "name": "commands.js",
+        "description": "",
+        "path": "commands/",
+        "type": "Blob",
+        "tree": null
+      },
+      "pingCommand.js": {
+        "name": "pingCommand.js",
+        "description": "",
+        "path": "commands/",
+        "type": "Blob",
+        "tree": null
+      }
+    }
+  },
+  "config.json": {
+    "name": "config.json",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "main.js": {
+    "name": "main.js",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "nodemon.json": {
+    "name": "nodemon.json",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "package.json": {
+    "name": "package.json",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "utils": {
+    "name": "utils",
+    "description": "",
+    "path": "",
+    "type": "Tree",
+    "tree": {
+      "config.js": {
+        "name": "config.js",
+        "description": "",
+        "path": "utils/",
+        "type": "Blob",
+        "tree": null
+      }
+    }
+  },
+  "yarn.lock": {
+    "name": "yarn.lock",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  }
+}

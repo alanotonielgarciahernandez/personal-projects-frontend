@@ -1,0 +1,358 @@
+{
+  ".gitignore": {
+    "name": ".gitignore",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "LICENSE": {
+    "name": "LICENSE",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "README.md": {
+    "name": "README.md",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "assets": {
+    "name": "assets",
+    "description": "",
+    "path": "",
+    "type": "Tree",
+    "tree": {
+      "commands": {
+        "name": "commands",
+        "description": "",
+        "path": "assets/",
+        "type": "Tree",
+        "tree": {
+          "8ball_command.js": {
+            "name": "8ball_command.js",
+            "description": "",
+            "path": "assets/commands/",
+            "type": "Blob",
+            "tree": null
+          },
+          "clean_command.js": {
+            "name": "clean_command.js",
+            "description": "",
+            "path": "assets/commands/",
+            "type": "Blob",
+            "tree": null
+          },
+          "commands.js": {
+            "name": "commands.js",
+            "description": "",
+            "path": "assets/commands/",
+            "type": "Blob",
+            "tree": null
+          },
+          "phoneDebug_command.js": {
+            "name": "phoneDebug_command.js",
+            "description": "",
+            "path": "assets/commands/",
+            "type": "Blob",
+            "tree": null
+          },
+          "phone_command.js": {
+            "name": "phone_command.js",
+            "description": "",
+            "path": "assets/commands/",
+            "type": "Blob",
+            "tree": null
+          },
+          "ping_command.js": {
+            "name": "ping_command.js",
+            "description": "",
+            "path": "assets/commands/",
+            "type": "Blob",
+            "tree": null
+          },
+          "test_command.js": {
+            "name": "test_command.js",
+            "description": "",
+            "path": "assets/commands/",
+            "type": "Blob",
+            "tree": null
+          },
+          "verify_task_command.js": {
+            "name": "verify_task_command.js",
+            "description": "",
+            "path": "assets/commands/",
+            "type": "Blob",
+            "tree": null
+          }
+        }
+      },
+      "events": {
+        "name": "events",
+        "description": "",
+        "path": "assets/",
+        "type": "Tree",
+        "tree": {
+          "daily_billie_eilish_album_event.js": {
+            "name": "daily_billie_eilish_album_event.js",
+            "description": "",
+            "path": "assets/events/",
+            "type": "Blob",
+            "tree": null
+          },
+          "daily_coraline_event.js": {
+            "name": "daily_coraline_event.js",
+            "description": "",
+            "path": "assets/events/",
+            "type": "Blob",
+            "tree": null
+          },
+          "daily_persona3_reload_album_event.js": {
+            "name": "daily_persona3_reload_album_event.js",
+            "description": "",
+            "path": "assets/events/",
+            "type": "Blob",
+            "tree": null
+          },
+          "daily_persona_gif_event.js": {
+            "name": "daily_persona_gif_event.js",
+            "description": "",
+            "path": "assets/events/",
+            "type": "Blob",
+            "tree": null
+          },
+          "events.js": {
+            "name": "events.js",
+            "description": "",
+            "path": "assets/events/",
+            "type": "Blob",
+            "tree": null
+          }
+        }
+      },
+      "img": {
+        "name": "img",
+        "description": "",
+        "path": "assets/",
+        "type": "Tree",
+        "tree": {
+          "pfp.png": {
+            "name": "pfp.png",
+            "description": "",
+            "path": "assets/img/",
+            "type": "Blob",
+            "tree": null
+          },
+          "phone-tasks": {
+            "name": "phone-tasks",
+            "description": "",
+            "path": "assets/img/",
+            "type": "Tree",
+            "tree": {
+              "6x6.png": {
+                "name": "6x6.png",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "7x6.png": {
+                "name": "7x6.png",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "8629x0.png": {
+                "name": "8629x0.png",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "8x6.png": {
+                "name": "8x6.png",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "8x7.png": {
+                "name": "8x7.png",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "8x8.png": {
+                "name": "8x8.png",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "captcha.jpg": {
+                "name": "captcha.jpg",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "coraline-album.jpg": {
+                "name": "coraline-album.jpg",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "duolingo.png": {
+                "name": "duolingo.png",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "hydrochoerus-hydrochaeris.JPG": {
+                "name": "hydrochoerus-hydrochaeris.JPG",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "lofi-girl.gif": {
+                "name": "lofi-girl.gif",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "lula.jpg": {
+                "name": "lula.jpg",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "makoto-yuki.gif": {
+                "name": "makoto-yuki.gif",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "pig.jpg": {
+                "name": "pig.jpg",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "piolin-good-morning1.jpg": {
+                "name": "piolin-good-morning1.jpg",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "piolin-good-morning2.jpg": {
+                "name": "piolin-good-morning2.jpg",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "pou.gif": {
+                "name": "pou.gif",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "ren-amamiya.gif": {
+                "name": "ren-amamiya.gif",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "uwu.jpg": {
+                "name": "uwu.jpg",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "videogame-music-is-better.png": {
+                "name": "videogame-music-is-better.png",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              },
+              "yu-narukami.gif": {
+                "name": "yu-narukami.gif",
+                "description": "",
+                "path": "assets/img/phone-tasks/",
+                "type": "Blob",
+                "tree": null
+              }
+            }
+          }
+        }
+      },
+      "json": {
+        "name": "json",
+        "description": "",
+        "path": "assets/",
+        "type": "Tree",
+        "tree": {
+          "phone_tasks.json": {
+            "name": "phone_tasks.json",
+            "description": "",
+            "path": "assets/json/",
+            "type": "Blob",
+            "tree": null
+          }
+        }
+      }
+    }
+  },
+  "config.json": {
+    "name": "config.json",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "main.js": {
+    "name": "main.js",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "nodemon.json": {
+    "name": "nodemon.json",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "package.json": {
+    "name": "package.json",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  },
+  "yarn.lock": {
+    "name": "yarn.lock",
+    "description": "",
+    "path": "",
+    "type": "Blob",
+    "tree": null
+  }
+}

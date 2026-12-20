@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "images": {
+        "logo": "uploads/nanobot-logo.png"
+      },
+      "name": {
+        "original": "nanobot"
+      },
+      "defaultBranch": {
+        "name": "master"
+      },
+      "issueCount": 0
+    }
+  ],
+  "branches": [
+    {
+      "hash": "31af94af08c4e7a647684af3dc3782f374c7cc22",
+      "aheadbehind": {
+        "ahead": 0,
+        "behind": 0
+      },
+      "name": "master",
+      "date": "2026-11-28T05:58:26Z"
+    },
+    {
+      "hash": "b4393baf45735a71bd67f42551fbc834c35a03f1",
+      "aheadbehind": {
+        "ahead": 3,
+        "behind": 6
+      },
+      "name": "legacy",
+      "date": "2026-11-28T05:55:30Z"
+    }
+  ]
+}

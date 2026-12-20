@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "images": {
+        "logo": "uploads/nanobot-logo.png"
+      },
+      "name": {
+        "original": "nanobot"
+      },
+      "defaultBranch": {
+        "name": "master"
+      },
+      "tagCount": 1,
+      "issueCount": 0
+    }
+  ],
+  "tags": [
+    {
+      "hash": "a9a96da85b1b4abe08c47df1285a8ecf4213cfab",
+      "name": "v1.0.0",
+      "date": "2026-10-06T03:50:59Z",
+      "message": [
+        "Initial commit: initialize Nanobot Discord bot with basic commands and configuration",
+        "- Added LICENSE file with MIT license.\n- Created README.md with project information and usage instructions.\n- Implemented 8ball command for random yes/no responses.\n- Developed clear command to delete a specified number of messages.\n- Set up commands management system to dynamically load command files.\n- Added ping command to check bot responsiveness.\n- Created config.json for bot token and prefix configuration.\n- Implemented main.js to handle bot initialization and command execution.\n- Added nodemon.json for development environment configuration.\n- Created package.json with dependencies and scripts for development.\n- Implemented utility functions for loading configuration from JSON.\n- Added yarn.lock for dependency management."
+      ]
+    }
+  ]
+}

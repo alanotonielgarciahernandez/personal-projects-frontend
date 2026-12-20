@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "images": {
+        "logo": "uploads/nanobot-logo.png"
+      },
+      "issueCount": 0,
+      "name": {
+        "original": "nanobot"
+      }
+    }
+  ],
+  "issues": []
+}

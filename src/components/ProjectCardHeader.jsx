@@ -14,6 +14,7 @@ import { useLoaderData, useNavigate } from 'react-router-dom';
 import { BranchListing } from './BranchListing';
 import { CodeOptions } from './CodeOptions';
 import { ProjectContext } from '../context/ProjectContext';
+import { getAssetUrl } from '../helpers';
 
 export const ProjectCardHeader = () =>
 {
@@ -28,7 +29,7 @@ export const ProjectCardHeader = () =>
         { /* First row placed on top. */ }
         <Image
           // Project logo image.
-          src={ `${ import.meta.env.VITE_API_URL }/${ project.data.images.logo }` }
+          src={ getAssetUrl( project.data.images.logo ) }
           height='50px'
           className='m-2'
           onErrorCapture={ e => e.target.style.display = 'none' }

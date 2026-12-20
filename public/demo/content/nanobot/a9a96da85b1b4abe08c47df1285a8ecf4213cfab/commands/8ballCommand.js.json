@@ -1,0 +1,20 @@
+[
+  "'use strict'\r",
+  "\r",
+  "const answers = [ 'Yes', 'No' ];\r",
+  "\r",
+  "export default\r",
+  "{\r",
+  "  name: '8ball',\r",
+  "  description: 'Sends random answer',\r",
+  "  usage: '<prefix> 8ball',\r",
+  "\r",
+  "  async execute( _, msg, __ ) {\r",
+  "    // Get Random Number\r",
+  "    const randomIndex = Math.round( Math.random() * ( answers.length -1 ) );\r",
+  "\r",
+  "    msg.channel.send( answers[ randomIndex ] );\r",
+  "  },\r",
+  "};\r",
+  ""
+]

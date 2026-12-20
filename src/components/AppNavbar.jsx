@@ -11,6 +11,7 @@ import { useNavigate } from 'react-router-dom';
 // Import custom components.
 import { ProjectContext } from '../context/ProjectContext';
 import { SectionContext } from '../context/SectionContext';
+import { getAssetUrl } from '../helpers';
 import { NavbarSearchButton } from './NavbarSearchButton';
 
 export const AppNavbar = () =>
@@ -72,7 +73,7 @@ export const AppNavbar = () =>
               >
                 <Image
                   // Displays the selected project icon.
-                  src={ `${ import.meta.env.VITE_API_URL }/${ project.data.images.logo }` }
+                  src={ getAssetUrl( project.data.images.logo ) }
                   height='25px'
                   className='me-2'
                   onErrorCapture={ e => e.target.style.display = 'none' }

@@ -1,0 +1,34 @@
+{
+  "branch": "",
+  "date": "Sun, 11 Oct 2026 23:47:25 -0600",
+  "diff": {
+    "README.md": [
+      "@@ -52,11 +52,12 @@ Make sure **Message Content Intent** is enabled in the [ Discord Developer Porta\n",
+      "Context ",
+      "Context ## Commands",
+      "Context ",
+      "Deletion | Command       | Description                                                                 |",
+      "Deletion |---------------|-----------------------------------------------------------------------------|",
+      "Deletion | `@Bot ping`       | Check if the bot is online. Replies with latency in ms.                     |",
+      "Deletion | `@Bot 8ball <q>`  | Magic 8-ball style answers to a question.                                   |",
+      "Deletion | `@Bot clean [n]`  | Delete the last `n` messages (default 10, max 100). Requires Manage Messages. |",
+      "Addition | Command               | Description                                                                   |",
+      "Addition |-----------------------|-------------------------------------------------------------------------------|",
+      "Addition | `@Bot help [command]` | Get command information and usage.                                            |",
+      "Addition | `@Bot ping`           | Check if the bot is online. Replies with latency in ms.                       |",
+      "Addition | `@Bot 8ball <q>`      | Magic 8-ball style answers to a question.                                     |",
+      "Addition | `@Bot clean [n]`      | Delete the last `n` messages (default 10, max 100). Requires Manage Messages. |",
+      "Context ",
+      "Context Aliases: `@Bot eightball`, `@Bot clear`, `@Bot purge`.",
+      "Context "
+    ]
+  },
+  "linesChanged": {
+    "added": 6,
+    "deleted": 5
+  },
+  "message": [
+    "docs: update command list in README for clarity"
+  ],
+  "parent": "aa67d4ef1093b760fef28b3c9e9382612b129e1c"
+}

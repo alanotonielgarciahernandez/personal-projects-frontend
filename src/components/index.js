@@ -5,6 +5,7 @@ export * from './AppFooter';
 export * from './AppNavbar';
 export * from './BranchListing';
 export * from './CodeOptions';
+export * from './DemoAlert';
 export * from './ExploreProjectCard';
 export * from './FilesTree';
 export * from './ImportantFilesViewer';

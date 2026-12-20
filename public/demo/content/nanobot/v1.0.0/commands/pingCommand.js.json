@@ -1,0 +1,22 @@
+[
+  "'use strict'\r",
+  "\r",
+  "export default\r",
+  "{\r",
+  "  name: 'ping',\r",
+  "  description: 'Returns Pong!',\r",
+  "  usage: '<prefix> ping',\r",
+  "\r",
+  "  async execute( _, msg, __ )\r",
+  "  {\r",
+  "    msg.channel.send( 'Pong!' )\r",
+  "    .then(\r",
+  "      m =>\r",
+  "      {\r",
+  "        m.edit( `Pong! with ${ m.createdTimestamp - msg.createdTimestamp }ms` )\r",
+  "      }\r",
+  "    );\r",
+  "  },\r",
+  "};\r",
+  ""
+]

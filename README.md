@@ -6,24 +6,24 @@
   **GitHub-like web application to browse the source code of personal projects.**  
   **Aplicación web estilo GitHub para explorar el código fuente de proyectos personales.**
 
-  [![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
-  [![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-  [![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
-  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+  [ ![ React ]( https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB ) ]( https://react.dev/ )
+  [ ![ Vite ]( https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white ) ]( https://vitejs.dev/ )
+  [ ![ Bootstrap ]( https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white ) ]( https://getbootstrap.com/ )
+  [ ![ License: MIT ]( https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square ) ]( https://opensource.org/licenses/MIT )
 
-  [![Live Demo](https://img.shields.io/badge/Live_Demo-projects.alanotonielgarciahernandez.com-blue?style=flat-square)](https://projects.alanotonielgarciahernandez.com)
+  [ ![ Live Demo ]( https://img.shields.io/badge/Live_Demo-projects.alanotonielgarciahernandez.com-blue?style=flat-square ) ]( https://projects.alanotonielgarciahernandez.com )
 </div>
 
 ---
 
 ## Demo / Demostración
 
-**Live / En vivo:** [https://projects.alanotonielgarciahernandez.com](https://projects.alanotonielgarciahernandez.com)
+**Live / En vivo:** [ https://projects.alanotonielgarciahernandez.com ]( https://projects.alanotonielgarciahernandez.com )
 
 <!-- Add screenshots -->
-![Home](./docs/screenshots/home.png)
-![Files](./docs/screenshots/files.png)
-![Commits](./docs/screenshots/commits.png)
+![ Home ]( ./docs/screenshots/home.png )
+![ Files ]( ./docs/screenshots/files.png )
+![ Commits ]( ./docs/screenshots/commits.png )
 
 ## What it does / Qué hace
 
@@ -58,7 +58,7 @@
 
 - Node.js 18+
 - Yarn
-- The backend running (or a public URL)
+- The backend running (or a public URL), unless `VITE_DEMO=true`
 
 ### Steps / Pasos
 
@@ -71,11 +71,32 @@ yarn install
 Create a `.env` file:
 
 ```env
-VITE_API_URL=http://localhost:8080
+VITE_API_URL=http://localhost:3000
+VITE_DEMO=false
 ```
 
 ```bash
 yarn dev
+```
+
+### Static demo / Demostración estática
+
+Set `VITE_DEMO=true` to serve the snapshots in `public/demo` without the backend.  
+*Define `VITE_DEMO=true` para servir las capturas de `public/demo` sin el backend.*
+
+Refresh those snapshots with the backend running:  
+*Actualiza esas capturas con el backend en ejecución:*
+
+```bash
+yarn snapshot:demo
+```
+
+Then build and preview the static site:  
+*Después construye y previsualiza el sitio estático:*
+
+```bash
+yarn build
+yarn preview
 ```
 
 ## Technical decisions / Decisiones técnicas
@@ -88,7 +109,7 @@ yarn dev
 
 ## Related / Relacionado
 
-Backend: [personal-projects-backend](https://github.com/alanotonielgarciahernandez/personal-projects-backend)
+Backend: [ personal-projects-backend ]( https://github.com/alanotonielgarciahernandez/personal-projects-backend )
 
 ## License / Licencia
 

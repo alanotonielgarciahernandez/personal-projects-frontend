@@ -4,7 +4,7 @@
 import { Outlet } from 'react-router-dom';
 
 // Import custom components.
-import { AppFooter, AppNavbar } from './components';
+import { AppFooter, AppNavbar, DemoAlert } from './components';
 import { ProjectProvider } from './context/ProjectProvider';
 import { SectionProvider } from './context/SectionProvider';
 import { loadIcons } from './helpers';
@@ -25,6 +25,9 @@ export const App = () =>
         <SectionProvider>
           { /* Display Navbar on top */ }
           <AppNavbar />
+
+          { /* Display the demo alert if the demo mode is enabled */ }
+          { import.meta.env.VITE_DEMO === 'true' ? <DemoAlert /> : null }
 
           { /* Display the children passed by the router */ }
           <Outlet />

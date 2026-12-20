@@ -1,0 +1,15 @@
+[
+  "{\r",
+  "    \"token\":                        \"\",\r",
+  "    \"prefix\":                       \"nano\",\r",
+  "    \"subscriberID\":                 \"YOUR_DISCORD_USER_ID\",\r",
+  "    \"administratorID\":              \"YOUR_DISCORD_ADMIN_ID\",\r",
+  "    \"imagesPath\":                   \"./assets/img/phone-tasks/\",\r",
+  "\r",
+  "    \"taskResponseTimer\":            120000,\r",
+  "    \"deleteClearedMessageTimer\":    1000,\r",
+  "\r",
+  "    \"tenorAPIKey\":                  \"\"\r",
+  "}\r",
+  ""
+]

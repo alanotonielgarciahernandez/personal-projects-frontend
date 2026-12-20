@@ -8,7 +8,7 @@ import { useNavigate } from 'react-router-dom';
 
 // Import custom components.
 import { getIconByLanguage } from '../helpers/getIcon';
-import { getTime } from '../helpers';
+import { getAssetUrl, getTime } from '../helpers';
 
 export const ExploreProjectCard = ( { className, project } ) =>
 {
@@ -36,7 +36,7 @@ export const ExploreProjectCard = ( { className, project } ) =>
         style=
         {
           {
-            backgroundImage: `linear-gradient( to right, rgb( 15, 15, 15, 1), transparent ), url( '${ import.meta.env.VITE_API_URL }/${ project.images.background }' )`,
+            backgroundImage: `linear-gradient( to right, rgb( 15, 15, 15, 1), transparent ), url( '${ getAssetUrl( project.images.background ) }' )`,
             backgroundPosition: 'right center',
             backgroundSize: 'cover'
           }
@@ -49,7 +49,7 @@ export const ExploreProjectCard = ( { className, project } ) =>
             <Image
               // Project logo.
               rounded
-              src={ `${ import.meta.env.VITE_API_URL }/${ project.images.logo }` }
+              src={ getAssetUrl( project.images.logo ) }
               height='80px'
               className='me-2'
               onErrorCapture={ e => e.target.style.display = 'none' }

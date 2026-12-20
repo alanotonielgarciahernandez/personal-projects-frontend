@@ -1,0 +1,27 @@
+{
+  "projects": [
+    {
+      "id": "6b273bc93dae4c4115f72041",
+      "images": {
+        "logo": "uploads/nanobot-logo.png"
+      },
+      "issueCount": 0,
+      "name": {
+        "original": "nanobot"
+      }
+    }
+  ],
+  "branches": [
+    {
+      "name": "master"
+    },
+    {
+      "name": "legacy"
+    }
+  ],
+  "tags": [
+    {
+      "name": "v1.0.0"
+    }
+  ]
+}
