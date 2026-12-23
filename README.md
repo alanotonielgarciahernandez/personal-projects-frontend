@@ -21,8 +21,8 @@
 **Live / En vivo:** [ https://projects.alanotonielgarciahernandez.com ]( https://projects.alanotonielgarciahernandez.com )
 
 <!-- Add screenshots -->
-![ Home ]( ./docs/screenshots/home.png )
-![ Files ]( ./docs/screenshots/files.png )
+![ Explore ]( ./docs/screenshots/explore.png )
+![ Project ]( ./docs/screenshots/project.png )
 ![ Commits ]( ./docs/screenshots/commits.png )
 
 ## What it does / Qué hace
